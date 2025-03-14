@@ -4,5 +4,5 @@ Here i'll detail basic techniques step-by-step to pen-testing different escenari
 With Netspion you can automatize all of this.
 
 # Index
-* [Web hacking](web-hacking.md)
+* [Web hacking](web-hacking)
 * Microsoft Windows / Active Directory
