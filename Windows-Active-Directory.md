@@ -22,4 +22,5 @@
   * Interact with AD CS. Commonly used to exploit ADCS and obtain a privileged certificate (i.e Administrator) from vulnerable templates using an account with "_certificates request_" right.
 
 # Hack the Box basic machine overview
+## Information
 ## Step by step
