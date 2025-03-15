@@ -21,7 +21,5 @@
 * **certipy-ad**
   * Interact with AD CS. Commonly used to exploit ADCS and obtain a privileged certificate (i.e Administrator) from vulnerable templates using an account with "_certificates request_" right.
 
-# Step-by-step
-
-
-# Hack the Box basic Machine overview
+# Hack the Box basic machine overview
+## Step by step
