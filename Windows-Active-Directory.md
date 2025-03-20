@@ -21,7 +21,7 @@
 * **certipy-ad**
   * Interact with AD CS. Commonly used to exploit ADCS and obtain a privileged certificate (i.e Administrator) from vulnerable templates using an account with "_certificates request_" right.
 * **pywhisker & PKINITtools**
-  * pywhisker manipulate ``msDs-KeyCredentialLink`` which is used to store credentials based on public keys and grant the abilty to passwordless logins.
+  * pywhisker manipulate ``msDs-KeyCredentialLink`` which is used to store credentials based on public keys and grant the ability to passwordless logins.
   * PKINITtools for request TGT using PFX/PEM files and obtain AS-REP encryption keys (**gettgtpkinit**) and get NT hashes using that keys (**getnthash**)
 
 # Hack the Box basic machine
