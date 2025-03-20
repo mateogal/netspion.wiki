@@ -6,4 +6,4 @@ With Netspion you can automatize all of them.
 # Index
 * [Recon](recon)
 * [Web hacking](web-hacking)
-* [Microsoft Windows / Active Directory](Windows---Active-Directory)
+* [Microsoft Windows / Active Directory](Windows-Active-Directory)
