@@ -69,7 +69,7 @@ This is where Bloodhound can save your life. With Bloodhound we can view relatio
 Making a dump of the information and using it on Bloodhound we found that the user **"ryan"** has **WriteOwner** relationship above **"ca_svc"** account and this can we abused with some techniques.  
 Looking **ca_svc** information on Bloodhound we can see it's member of **"cert publishers"** group. Maybe using this account we can see if there are certificates misconfigured and by the account name it seems to be some kind of certificates manager/service, but for this we need a password or hash to use **"certipy-ad"**.  
 Following the Bloodhound recommendations for Linux Abuse, first of all we need to edit the owner and rights of the **"ca_svc"** using **"ryan"**.
-1. ``impacket-owneredit -action write -new-owner ryan -target ca_svc sequel.htb/ryan:WqSZAF6CysDQbGb3``
+1. ``impacket-owneredit -action write -new-owner ryan -target ca_svc sequel.htb/ryan:WqSZAF6CysDQbGb3``  
    ``impacket-dacledit -action write -rights FullControl -principal ryan -target ca_svc sequel.htb/ryan:WqSZAF6CysDQbGb3``  
    Now we can try any of the Bloodhound abuse recommendations, using kerberoasting doesn't seem to be a good choice because we'll need to crack the password with the hash later.  
    Doing a "Force Password Change" and then using the account will work but be careful with password changes because this can impact on services or configurations on the operating system and cause errors.  
